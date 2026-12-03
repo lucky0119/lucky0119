@@ -25,6 +25,7 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Shanghai
+          config_display: large
           plugin_languages: yes
           plugin_languages_limit: 6
           plugin_languages_sections: most-used
